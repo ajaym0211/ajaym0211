@@ -8,11 +8,11 @@ Based in Belfast, open to opportunities across the UK. MSc Financial Analytics, 
 Python · SQL · Excel · Tableau · R · Data Quality · Risk Analytics · Financial Analysis
 
 ## Projects
-- **Insurance Customer Database and Data Quality Pipeline** — SQL, Access, R
-- **Currency Exposure of GSK Share Returns** — R regression
-- **Forecasting S&P 500 Returns** — ARIMA, GARCH, Random Forest
-- **Random Forest vs Linear Factor Model on Dow Jones 30** — Python backtest
-- **Equity Research and Valuation: BAE Systems** — Excel DCF model
+- [Insurance Customer Database and Data Quality Pipeline](https://github.com/ajaym0211/insurance-database-data-quality) — SQL, Access, R
+- [Currency Exposure of GSK Share Returns](https://github.com/ajaym0211/gsk-currency-exposure) — R regression
+- [Forecasting S&P 500 Returns](https://github.com/ajaym0211/sp500-return-forecasting) — ARIMA, GARCH, Random Forest
+- [Random Forest vs Linear Factor Model on Dow Jones 30](https://github.com/ajaym0211/dow-jones-random-forest-backtest) — Python backtest
+- [Equity Research and Valuation: BAE Systems](https://github.com/ajaym0211/bae-systems-equity-valuation) — Excel DCF model
 
 ## Awards
 Future-Ready Award (Queen's, for Queen's Student Managed Fund) · Genpact Bronze Award · Q2 CSAT Performer
