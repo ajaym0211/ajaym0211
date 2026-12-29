@@ -1,11 +1,21 @@
-👋 Greetings! I'm Ajay M (@ajaym0211)!
+# Hi, I'm Ajay Mohan
 
-👀 I'm deeply fascinated by the realm of data engineering, where the magic of transforming raw data into valuable insights happens.
+**Data and Risk Analyst | Python, SQL, Excel, Tableau**
 
-🌱 Currently, I'm immersed in learning various data engineering tools and technologies, honing my skills to craft robust pipelines and architectures that power data-driven decision-making.
+Based in Belfast, open to opportunities across the UK. MSc Financial Analytics, Queen's University Belfast. Ex-Data Management Associate at Genpact (3 years).
 
-💞️ I'm actively seeking opportunities to collaborate with fellow data engineers, whether it's brainstorming ideas, working on projects, or sharing experiences to collectively push the boundaries of what's possible with data.
+## Skills
+Python · SQL · Excel · Tableau · R · Data Quality · Risk Analytics · Financial Analysis
 
-✨ Fun fact: I'm good at growing indoor plants. I have lots of them, and they make me feel calm when I'm surrounded by data stuff.
+## Projects
+- **Insurance Customer Database and Data Quality Pipeline** — SQL, Access, R
+- **Currency Exposure of GSK Share Returns** — R regression
+- **Forecasting S&P 500 Returns** — ARIMA, GARCH, Random Forest
+- **Random Forest vs Linear Factor Model on Dow Jones 30** — Python backtest
+- **Equity Research and Valuation: BAE Systems** — Excel DCF model
 
-📫 Feel free to reach out to me via email at ajaymohan.0211@gmail.com to connect and explore potential collaborations. Let's embark on this data-driven journey together!
+## Awards
+Future-Ready Award (Queen's, for Queen's Student Managed Fund) · Genpact Bronze Award · Q2 CSAT Performer
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/ajaym0211/)
